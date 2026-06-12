@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BST.vcxproj" Id="5c0eb653-6531-4f99-a83a-b483ce647ce5" />
+</Solution>
